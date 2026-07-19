@@ -1,0 +1,17 @@
+{
+  "name": "antigravity-context-monitor",
+  "version": "1.0.0",
+  "description": "Real-time context window, agent thoughts, and tool execution monitor for Google Antigravity IDE.",
+  "author": {
+    "name": "NARVE Developer"
+  },
+  "repository": "https://github.com/SHIZOSHAZIA/antigravity-context-monitor",
+  "license": "MIT",
+  "keywords": [
+    "antigravity",
+    "context-window",
+    "monitor",
+    "agent-thoughts",
+    "debugger"
+  ]
+}
